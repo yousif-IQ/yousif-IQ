@@ -2,7 +2,7 @@
 
 <h1>Yousif Wazni</h1>
 
-<h3>Co-Founder @ Nurunim · Security Researcher · Software &amp; AI Engineer</h3>
+<h3>Co-Founder @ Nurunim · Security Researcher · AI Power User</h3>
 
 <p>I build secure software and break it: AI agents, web and mobile products, and vulnerability research in open-source software.</p>
 
@@ -17,7 +17,7 @@
 ```python
 class Yousif:
     role    = "Co-Founder @ Nurunim"
-    hats    = ["Security Researcher", "Software Engineer", "AI Engineer"]
+    hats    = ["Security Researcher", "Software Developer", "AI Power User"]
     focus   = ["Vulnerability Research", "Web & API Security", "LLM Agents"]
     builds  = ["AI agents", "web platforms", "mobile apps"]
     system  = "Linux"
@@ -42,7 +42,6 @@ software, recognised by **CERT-IQ**. Cybersecurity Engineering student.
 ## Projects
 
 - **[rabbitmq-c-research](https://github.com/yousif-IQ/rabbitmq-c-research)** — write-ups, PoCs and a reproducible Docker lab for my rabbitmq-c findings.
-- **[H-HIDPS](https://github.com/yousif-IQ/H-HIDPS)** — host-based intrusion detection & prevention system with a Flask dashboard; detects port scans, SYN floods and ARP spoofing and blocks attackers with iptables.
 - **Burp Repeater Tab Namer** — Burp Suite extension that names Repeater tabs by HTTP method/path or GraphQL operation.
 - **Nurunim products** — AI customer-service agents, web platforms and mobile apps (Python, Go, TypeScript, Flutter).
 
@@ -52,9 +51,9 @@ software, recognised by **CERT-IQ**. Cybersecurity Engineering student.
 
 | Security | Engineering | AI |
 |:---:|:---:|:---:|
-| Vulnerability Research | Python · Go · TypeScript | LLM Agents & Harnesses |
-| Web & API Pentesting | FastAPI · React · Flutter | RAG · Tool use / MCP |
-| Source-Code Auditing | PostgreSQL · Docker · Linux | Prompt-injection Testing |
+| Vulnerability Research | Python · Go · TypeScript | Driving LLM Agents |
+| Web & API Pentesting | FastAPI · React · Flutter | AI-Augmented Workflows |
+| Source-Code Auditing | PostgreSQL · Docker · Linux | Prompt Engineering · MCP |
 
 </div>
 
